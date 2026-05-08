@@ -1,0 +1,19 @@
+{
+  "_instructions": "Fill in all fields before building. Use zone/village only — no street-level addresses for safety.",
+  "police": [
+    { "name": "Maroua Central Station", "zone": "Far North Region", "phone": "+237XXXXXXXXX" }
+  ],
+  "hotlines": [
+    { "name": "National GBV Hotline", "description": "Free 24/7 — Ministry of Women Affairs", "phone": "1525" },
+    { "name": "National Emergency",   "description": "Police & Fire emergency line",            "phone": "117"  }
+  ],
+  "ngos": [
+    { "name": "ALVF Cameroon", "zone": "Maroua — Women's Support Services", "phone": "+237XXXXXXXXX", "audioInfo": "alvf_info" },
+    { "name": "CAMVWA",        "zone": "Ngaoundéré — GBV Support",          "phone": "+237XXXXXXXXX", "audioInfo": "camvwa_info" }
+  ],
+  "trustedContacts": [
+    { "id": "tc_001", "name": "Fatima",  "role": "Community Health Worker",  "zone": "Ngaoundéré zone", "phone": "+237XXXXXXXXX" },
+    { "id": "tc_002", "name": "Moussa",  "role": "Community Elder",           "zone": "Maroua North",    "phone": "+237XXXXXXXXX" },
+    { "id": "tc_003", "name": "Aisha",   "role": "NGO Coordinator",           "zone": "Garoua zone",     "phone": "+237XXXXXXXXX" }
+  ]
+}

@@ -1,0 +1,8 @@
+[
+  { "id": "m1", "order": 1, "title": "Peace at Home",              "topic": "Domestic conflict & non-violence",     "duration": "4:20", "storyAudio": "m1_story",   "messageAudio": "m1_message", "quizIds": ["q1_1","q1_2","q1_3"] },
+  { "id": "m2", "order": 2, "title": "Respect for Women",          "topic": "Dignity and equal rights",             "duration": "3:45", "storyAudio": "m2_story",   "messageAudio": "m2_message", "quizIds": ["q2_1","q2_2","q2_3"] },
+  { "id": "m3", "order": 3, "title": "Protecting Girls",           "topic": "Child protection & early marriage",    "duration": "4:10", "storyAudio": "m3_story",   "messageAudio": "m3_message", "quizIds": ["q3_1","q3_2","q3_3"] },
+  { "id": "m4", "order": 4, "title": "Economic Abuse",             "topic": "Financial control & exploitation",     "duration": "3:55", "storyAudio": "m4_story",   "messageAudio": "m4_message", "quizIds": ["q4_1","q4_2","q4_3"] },
+  { "id": "m5", "order": 5, "title": "Danger Signs",               "topic": "Recognising escalating abuse",         "duration": "4:30", "storyAudio": "m5_story",   "messageAudio": "m5_message", "quizIds": ["q5_1","q5_2","q5_3"] },
+  { "id": "m6", "order": 6, "title": "Safe Response",              "topic": "What to do, where to go",              "duration": "4:05", "storyAudio": "m6_story",   "messageAudio": "m6_message", "quizIds": ["q6_1","q6_2","q6_3"] }
+]

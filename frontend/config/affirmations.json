@@ -1,0 +1,10 @@
+[
+  { "id": "a1", "emoji": "💜", "title": "You Are Loved",          "subtitle": "You matter deeply to others.",         "audio": "a1" },
+  { "id": "a2", "emoji": "🌿", "title": "You Are Strong",         "subtitle": "You have survived. You have courage.", "audio": "a2" },
+  { "id": "a3", "emoji": "🌟", "title": "Help Is Near",           "subtitle": "Support is available right now.",      "audio": "a3" },
+  { "id": "a4", "emoji": "🕊",  "title": "You Deserve Peace",     "subtitle": "Peace is your right, not a privilege.","audio": "a4" },
+  { "id": "a5", "emoji": "🌸", "title": "You Are Not Alone",      "subtitle": "Many others share this journey.",      "audio": "a5" },
+  { "id": "a6", "emoji": "✨", "title": "Better Days Come",        "subtitle": "This moment will not last forever.",   "audio": "a6" },
+  { "id": "a7", "emoji": "💫", "title": "Your Feelings Matter",   "subtitle": "Every feeling you have is valid.",     "audio": "a7" },
+  { "id": "a8", "emoji": "🌙", "title": "Take This Moment",       "subtitle": "Breathe. You are safe right now.",     "audio": "a8" }
+]

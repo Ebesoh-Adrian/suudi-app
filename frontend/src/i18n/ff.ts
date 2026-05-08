@@ -1,0 +1,43 @@
+// Fulfulde (Mbororo dialect) — placeholder translations
+// To be reviewed and completed by certified Fulfulde language consultant
+export const ff: typeof import('./en').en = {
+  welcome: 'Njaaraama e Community Guide',
+  chooseLanguage: 'Suɓɓo Yeso',
+  tapToPreview: 'Tappo a heɗo',
+  home: { greeting: 'Jaamraama 👋', subtitle: 'Njaaraama e Community Guide', language: 'Yeso' },
+  tabs: { learn: 'Janngal', uplift: 'Muuyɗo', support: 'Ballal', settings: 'Ɗowitaagal' },
+  learn: { title: 'Heɗo e Janng', subtitle: '6 Tinndi · Offline', progress: (n) => `${n} / 6 ƴettaama` },
+  modules: {
+    m1: { title: 'Jam e Galle',         topic: 'Haɗde hakkunde galle' },
+    m2: { title: 'Hoolaare Debbo',      topic: 'Moƴƴere e hakke' },
+    m3: { title: 'Kuuje Rewɓe Ɓiɓɓe',  topic: 'Aafiye ɓiɓɓe rewɓe' },
+    m4: { title: 'Juumre Haɓɓere',      topic: 'Jaɓɓannde jawdi' },
+    m5: { title: 'Calminaali Jooni',    topic: 'Anndude calminaali' },
+    m6: { title: 'Jaabawol Moƴƴo',     topic: 'Ko waɗataa, ko yehtataa' },
+  },
+  quiz: { title: 'Laɓɓitinirgel', tapToHear: 'Tappo heɗo ñaawannde', noSave: 'Jaabawol alaa · Hisaab alaa' },
+  uplift: { title: "Aɗa wondi e yimɓe", subtitle: 'Waktu maa, tawa a newnii', choose: 'Suɓo ko haɓɓi a jooni' },
+  affirmations: {
+    a1: { title: 'A noddaama',          subtitle: 'A moƴƴi to yimɓe.' },
+    a2: { title: 'A semmbe',            subtitle: 'A wuurii. A haɓii.' },
+    a3: { title: 'Ballal ɓuri famɗa',  subtitle: 'Ballal woni tawa a jooni.' },
+    a4: { title: 'A haɓɓi jam',         subtitle: 'Jam woni hakke maa.' },
+    a5: { title: 'Aɗa wondi',          subtitle: 'Woɓɓe fof ngondi e oon laawol.' },
+    a6: { title: 'Ñalɗi moƴƴi ƴowtii', subtitle: 'Oon waktu wontaa timmude.' },
+    a7: { title: 'Miijo maa jogii miiyo', subtitle: 'Miijo kala a miijii woni tiɗɗo.' },
+    a8: { title: 'Siiw waktu oo',       subtitle: 'Nemmbaago. A newnii jooni.' },
+  },
+  support: { title: 'Yaho Ballal', subtitle: 'Ballal ɓuri famɗa', emergencyHub: 'Ballal Jaawngal Timmuɗo', emergencyHubSub: 'Udditir heen kala gollorde' },
+  emergency: { title: 'Ballal Jaawngal', safeMessage: 'A newnii. Ballal woni tawa a.', sendAlert: 'NELDU KAARAL E JANNGINOOƁE', callNow: 'Wii jooni', sendSMS: 'Neldu Kaaral' },
+  smsModal: { title: 'Neldu Kaaral?', message: 'Mbede ballal, arto a am.', recipients: (n) => `Neldataa e ${n}`, hold: 'Jokku seeɓe 3 haa neldat', cancel: 'Haɗ' },
+  settings: { title: 'Ɗowitaagal', subtitle: 'Suɓannde e Gollannde', language: 'Yeso Ngurndam', contacts: 'Jannginooɓe Moƴƴi', addContact: 'Faata Jannginoowo', textSize: 'Baasal Binngel', highContrast: 'Tiɗɗal Hito', autoPlay: 'Heɗo Timmondiral' },
+  exit: { button: '✕ Yaltir' },
+  emergency_bar: '🆘  Ballal — Jokku haa Wallaa',
+  onboarding: {
+    s1: { title: 'Aafiye Maa Adii',     body: 'App ngoo newnii. Alaa mo anndira ko gollotaa e mum.' },
+    s2: { title: 'Heɗo Sahaa Kala',     body: 'Tinndi kala ngollana internet. Tawa tan.' },
+    s3: { title: 'Ballal Ɓuri Famɗa',   body: 'Jannginooɓe e gollorde kala ngondi tawa a.' },
+    getStarted: 'Fuɗɗo →',
+    next: 'Yeeso →',
+  },
+} as any;
